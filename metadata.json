@@ -1,0 +1,6 @@
+{
+  "name": "墨闻 · 现代报刊新闻聚合",
+  "description": "实时聚合中文与国际双语新闻，支持离线阅读、个性化推荐、自定义标签、夜间模式与全文搜索。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

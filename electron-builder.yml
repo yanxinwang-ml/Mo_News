@@ -1,0 +1,52 @@
+appId: com.mowen.inkpress
+productName: 墨闻
+copyright: Copyright © 2026 墨闻 InkPress
+
+directories:
+  output: release
+  buildResources: electron/assets
+
+asar: true
+
+files:
+  - dist/**
+  - dist-electron/**
+  - package.json
+  - "!src/**"
+  - "!electron/**"
+  - "!server/**"
+  - "!server.ts"
+  - "!*.md"
+
+win:
+  icon: electron/assets/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  artifactName: "${productName}-${version}-${os}-${arch}.${ext}"
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: 墨闻
+
+mac:
+  icon: electron/assets/icon.png
+  category: public.app-category.news
+  target:
+    - dmg
+    - zip
+  artifactName: "${productName}-${version}-${os}-${arch}.${ext}"
+
+linux:
+  icon: electron/assets/icon.png
+  category: News
+  target:
+    - AppImage
+  artifactName: "${productName}-${version}-${os}-${arch}.${ext}"
